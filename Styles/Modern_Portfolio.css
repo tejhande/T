@@ -25,10 +25,10 @@
   --accent-glow: rgba(59, 130, 246, 0.25);
   --accent-emerald-glow: rgba(16, 185, 129, 0.25);
 
-  /* Typography Colors */
+  /* Typography Colors (WCAG 2.1 AA compliant) */
   --text-primary: #f9fafb;
-  --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
   --text-inverse: #0b0f17;
 
   /* Fonts */
@@ -262,6 +262,10 @@ button {
 
 .hamburger {
   display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
   background: transparent;
   border: none;
   color: var(--text-primary);
@@ -407,9 +411,20 @@ button {
 .hero-socials {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   color: var(--text-muted);
   font-size: 1.25rem;
+}
+
+.hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: var(--radius-sm);
+  transition: color var(--trans-fast), transform var(--trans-fast);
 }
 
 .hero-socials a:hover {
@@ -1244,8 +1259,10 @@ textarea.form-control {
 }
 
 .footer-social-btn {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--border-subtle);
