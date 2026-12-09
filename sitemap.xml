@@ -6,7 +6,7 @@
   <!-- Primary Canonical Homepage -->
   <url>
     <loc>https://tejashande.xyz/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   <!-- Resume Viewer Page -->
   <url>
     <loc>https://tejashande.xyz/resume.html</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -22,7 +22,7 @@
   <!-- Primary Resume PDF Document -->
   <url>
     <loc>https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -30,7 +30,7 @@
   <!-- Technical Utility Demo: Instagram Session Security Extension Page -->
   <url>
     <loc>https://tejashande.xyz/assets/insta.html</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
