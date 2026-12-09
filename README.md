@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio! Here, you'll discover my expertise in web development, design, and programming, alongside a showcase of the projects I've crafted. Explore how I’ve utilized technologies like WordPress, HTML, CSS, JavaScript, and React.js to bring innovative ideas to life. Dive into my journey of creativity and technical skills!
 
-![Portfolio Preview](https://tejashande.vercel.app/images/portfolio.webp)
+![Portfolio Preview](https://tejashande.xyz/images/portfolio.webp)
 
 ## 🚀 About Me
 
@@ -10,7 +10,7 @@ I’m a final-year Computer Engineering student with a deep passion for web deve
 
 ### Portfolio URL:
 
-[Visit my Portfolio](https://tejashande.vercel.app)
+[Visit my Portfolio](https://tejashande.xyz)
 
 ---
 
@@ -62,7 +62,7 @@ I’m a final-year Computer Engineering student with a deep passion for web deve
 
 ### Hosting
 
-The portfolio is hosted at [Vercel](https://tejashande.vercel.app), or you can host it using platforms like Netlify or GitHub Pages by deploying directly from this repository.
+The portfolio is hosted at [Vercel](https://tejashande.xyz), or you can host it using platforms like Netlify or GitHub Pages by deploying directly from this repository.
 
 ---
 

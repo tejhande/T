@@ -1,7 +1,7 @@
 # Tejas Hande - Engineering Portfolio & Knowledge Summary
 
 > Machine-readable profile for AI search engines (Perplexity, ChatGPT Search, Bing Copilot, Claude) and technical crawlers.
-> Primary URL: https://tejashande.vercel.app/
+> Primary URL: https://tejashande.xyz/
 > Updated: October 2026
 
 ## Identity & Professional Overview
@@ -52,6 +52,6 @@
 - **Repo URL:** https://github.com/ScrapeGraphAI/Scrapegraph-ai/commits/main/?author=tejhande
 
 ## Technical Verification & Artifacts
-- **Online Resume Viewer:** https://tejashande.vercel.app/resume.html
-- **PDF Resume:** https://tejashande.vercel.app/assets/TejasHande_2yr_MERN.pdf
-- **Sitemap XML:** https://tejashande.vercel.app/sitemap.xml
+- **Online Resume Viewer:** https://tejashande.xyz/resume.html
+- **PDF Resume:** https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf
+- **Sitemap XML:** https://tejashande.xyz/sitemap.xml

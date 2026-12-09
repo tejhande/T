@@ -1,5 +1,5 @@
 # ==============================================================================
-# robots.txt for Tejas Hande Portfolio (https://tejashande.vercel.app)
+# robots.txt for Tejas Hande Portfolio (https://tejashande.xyz)
 # Designed for Search Engine Crawlers & AI Answer Engines (GEO / AEO)
 # ==============================================================================
 
@@ -38,4 +38,4 @@ Allow: /assets/
 Disallow: /api/
 
 # Sitemap Location (Accurate Production URL)
-Sitemap: https://tejashande.vercel.app/sitemap.xml
+Sitemap: https://tejashande.xyz/sitemap.xml
