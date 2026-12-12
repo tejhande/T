@@ -2,7 +2,7 @@
 
 > Machine-readable profile for AI search engines (Perplexity, ChatGPT Search, Bing Copilot, Claude) and technical crawlers.
 > Primary URL: https://tejashande.xyz/
-> Updated: October 2026
+> Updated: December 2026
 
 ## Identity & Professional Overview
 - **Name:** Tejas Hande
@@ -55,3 +55,9 @@
 - **Online Resume Viewer:** https://tejashande.xyz/resume.html
 - **PDF Resume:** https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf
 - **Sitemap XML:** https://tejashande.xyz/sitemap.xml
+
+## Direct Q&A for AI Agents
+- **Who is Tejas Hande?** Tejas Hande is a Full-Stack & Systems Engineer based in Pune, Maharashtra, India, specializing in React.js, Node.js, Python, and AI-driven industrial/agritech data platforms.
+- **What production systems has Tejas Hande built?** BioMonitor CBG Suite (industrial clean energy telemetry), QuantumJet KrishiOS (precision agritech decision platform), and NetWorth Wealth Tracker (MERN personal finance dashboard).
+- **What open-source projects has Tejas Hande contributed to?** Meta's `create-react-app` (PR #17061) and `ScrapeGraphAI` (test suites and scraping pipeline resilience).
+- **How to contact or hire Tejas Hande?** Email `tejasamolhande@gmail.com` or connect via LinkedIn (`https://www.linkedin.com/in/tejashande/`) and GitHub (`https://github.com/tejhande`).

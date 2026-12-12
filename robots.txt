@@ -16,11 +16,16 @@ Allow: /Scripts/
 Allow: /images/
 Allow: /assets/
 
-# AI Search & Answer Engines (Crawl for Real-Time Search & Retrieval)
+# AI Search, Answer Engines & LLM Crawlers (GEO / AEO)
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
+User-agent: GPTBot
 User-agent: PerplexityBot
 User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
 User-agent: BingPreview
 Allow: /
 Allow: /Styles/
