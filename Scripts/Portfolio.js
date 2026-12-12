@@ -243,7 +243,7 @@ const projectsData = [
     description:
       "Corporate web platform engineered during software internship at Marsstrong International, standardizing brand communication and multi-device performance.",
     image: "images/marsstrong.webp",
-    liveUrl: "https://marsstrong.biz",
+    liveUrl: "https://marsstrong.xyz",
     sourceUrl: "https://github.com/tejhande/Marsstrong",
     isProprietary: false,
     sortOrder: 13,
