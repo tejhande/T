@@ -52,7 +52,7 @@
 - **Repo URL:** https://github.com/ScrapeGraphAI/Scrapegraph-ai/commits/main/?author=tejhande
 
 ## Technical Verification & Artifacts
-- **Online Resume Viewer:** https://tejashande.xyz/resume.html
+- **Online Resume Viewer:** https://tejashande.xyz/resume
 - **PDF Resume:** https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf
 - **Sitemap XML:** https://tejashande.xyz/sitemap.xml
 

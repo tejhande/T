@@ -13,7 +13,7 @@
 
   <!-- Resume Viewer Page -->
   <url>
-    <loc>https://tejashande.xyz/resume.html</loc>
+    <loc>https://tejashande.xyz/resume</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -29,7 +29,7 @@
 
   <!-- Technical Utility Demo: Instagram Session Security Extension Page -->
   <url>
-    <loc>https://tejashande.xyz/assets/insta.html</loc>
+    <loc>https://tejashande.xyz/assets/insta</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
