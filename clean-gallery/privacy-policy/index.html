@@ -4,9 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Clean Gallery</title>
-  <meta name="description" content="Privacy Policy for Clean Gallery (com.cleangallery.app), a 100% offline Android photo and video gallery and cleaning app." />
+  <meta name="description" content="Official Privacy Policy for Clean Gallery (com.cleangallery.app), a 100% offline Android photo and video gallery and cleaning app with on-device processing." />
+  <meta name="author" content="Tejas Hande" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://tejashande.xyz/clean-gallery/privacy-policy" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clean Gallery" />
+  <meta property="og:title" content="Privacy Policy — Clean Gallery" />
+  <meta property="og:description" content="Clean Gallery (com.cleangallery.app) is a 100% offline Android photo and video gallery app. No accounts, no ads, no analytics, and no internet permission." />
+  <meta property="og:url" content="https://tejashande.xyz/clean-gallery/privacy-policy" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Privacy Policy — Clean Gallery" />
+  <meta name="twitter:description" content="Clean Gallery (com.cleangallery.app) is a 100% offline Android photo and video gallery app. No accounts, no ads, no analytics, and no internet permission." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy — Clean Gallery",
+    "url": "https://tejashande.xyz/clean-gallery/privacy-policy",
+    "description": "Official Privacy Policy for Clean Gallery (com.cleangallery.app), a 100% offline Android photo and video gallery and cleaning app.",
+    "dateModified": "2026-12-23",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Person",
+      "name": "Tejas Hande",
+      "url": "https://tejashande.xyz"
+    },
+    "about": {
+      "@type": "MobileApplication",
+      "name": "Clean Gallery",
+      "identifier": "com.cleangallery.app",
+      "operatingSystem": "Android",
+      "applicationCategory": "PhotographyApplication"
+    }
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318181b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='-apple-system,Segoe UI,Roboto,sans-serif' font-size='28' font-weight='700' fill='%23fafafa'%3ECG%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
@@ -211,6 +246,11 @@
 
     p {
       margin: 0 0 0.9rem;
+      text-align: justify;
+    }
+
+    main li {
+      text-align: justify;
     }
 
     ul, ol {
@@ -254,8 +294,115 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 1rem 0;
+      margin: 0;
       font-size: 0.94rem;
+      min-width: 520px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 1rem 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .table-wrap tr:last-child td {
+      border-bottom: none;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 1.25rem 1rem 3rem;
+      }
+
+      header {
+        padding-bottom: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .intro,
+      nav.toc {
+        padding: 1rem 1.1rem;
+      }
+
+      nav.toc ol {
+        grid-template-columns: 1fr;
+        gap: 0.45rem;
+      }
+
+      nav.toc a {
+        display: inline-block;
+        padding: 0.15rem 0;
+      }
+
+      code {
+        word-break: break-word;
+      }
+
+      th, td {
+        padding: 0.6rem 0.7rem;
+        font-size: 0.88rem;
+      }
+
+      .table-wrap {
+        border: none;
+        background: transparent;
+        overflow-x: visible;
+      }
+
+      table {
+        min-width: 0;
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody {
+        display: grid;
+        gap: 0.75rem;
+      }
+
+      tr {
+        display: block;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 0.9rem 1rem;
+        box-shadow: var(--shadow);
+      }
+
+      td {
+        display: block;
+        border: none;
+        padding: 0;
+        text-align: justify;
+      }
+
+      td + td {
+        margin-top: 0.45rem;
+      }
+
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--text-secondary);
+        margin-bottom: 0.2rem;
+        text-align: left;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 0.35rem;
+      }
     }
 
     th, td {
@@ -361,6 +508,7 @@
           To function as a local gallery and cleanup tool, Clean Gallery requests Android media permissions
           appropriate for your version of Android:
         </p>
+        <div class="table-wrap">
         <table>
           <thead>
             <tr>
@@ -370,23 +518,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><code>READ_MEDIA_IMAGES</code></td>
-              <td>Access locally stored photos on Android 13 (API 33) and newer.</td>
+              <td data-label="Permission"><code>READ_MEDIA_IMAGES</code></td>
+              <td data-label="Scope">Access locally stored photos on Android 13 (API 33) and newer.</td>
             </tr>
             <tr>
-              <td><code>READ_MEDIA_VIDEO</code></td>
-              <td>Access locally stored videos on Android 13 (API 33) and newer.</td>
+              <td data-label="Permission"><code>READ_MEDIA_VIDEO</code></td>
+              <td data-label="Scope">Access locally stored videos on Android 13 (API 33) and newer.</td>
             </tr>
             <tr>
-              <td><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td>
-              <td>Support partial (user-selected) photo and video access on Android 14 (API 34) and newer.</td>
+              <td data-label="Permission"><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td>
+              <td data-label="Scope">Support partial (user-selected) photo and video access on Android 14 (API 34) and newer.</td>
             </tr>
             <tr>
-              <td><code>READ_EXTERNAL_STORAGE</code></td>
-              <td>Legacy media access on Android 12 and below (<code>maxSdkVersion="32"</code>).</td>
+              <td data-label="Permission"><code>READ_EXTERNAL_STORAGE</code></td>
+              <td data-label="Scope">Legacy media access on Android 12 and below (<code>maxSdkVersion="32"</code>).</td>
             </tr>
           </tbody>
         </table>
+        </div>
         <p>Clean Gallery also declares <code>VIBRATE</code> strictly for local haptic feedback during swipe gestures.</p>
         <p>Media permissions are used exclusively on your device to:</p>
         <ol>
@@ -535,6 +684,7 @@
 
     <footer>
       <span><strong>Clean Gallery</strong> (<code>com.cleangallery.app</code>)</span>
+      <span>Developed by Tejas Hande · <a href="https://tejashande.xyz" target="_blank" rel="noopener noreferrer">tejashande.xyz</a></span>
       <span>Last Updated: December 23, 2026</span>
     </footer>
   </div>
