@@ -34,4 +34,20 @@
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
+
+  <!-- Clean Gallery Privacy Policy -->
+  <url>
+    <loc>https://tejashande.xyz/clean-gallery/privacy-policy</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Expense Tracker Privacy Policy -->
+  <url>
+    <loc>https://tejashande.xyz/expense-tracker/privacy-policy</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
