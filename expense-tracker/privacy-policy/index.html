@@ -400,9 +400,11 @@
         <h2>3. Local Data Storage</h2>
         <p>Expense Tracker stores your data locally inside Android's private app sandbox:</p>
         <ul>
-          <li><strong>Room Database:</strong> Transactions, custom tags, and optional daily budget limits.</li>
-          <li><strong>SharedPreferences (<code>expense_tracker_prefs</code>):</strong> Theme preference (dark/light), default currency (default: <code>INR</code>), optional daily budget limit state, and optional signed-in Google account display metadata (email, name, profile picture URL).</li>
+          <li><strong>Room Database (Per-Account Isolated):</strong> Transactions, custom tags, and optional daily budget limits are stored locally in <code>expense_tracker.db</code> for guest mode, or in a separate isolated database file per signed-in Google account (<code>expense_tracker_&lt;hash&gt;.db</code>) so accounts never mix local logs.</li>
+          <li><strong>SharedPreferences (<code>expense_tracker_prefs</code>):</strong> Theme mode (<code>SYSTEM</code>, <code>DARK</code>, or <code>LIGHT</code>), default currency (default: <code>INR</code>), optional daily budget limit state, optional auto-backup toggle, optional App Lock settings (SHA-256 hashed PIN, failed attempt count, and lockout timestamp), and optional signed-in Google account display metadata (email, name, profile picture URL).</li>
           <li><strong>Temporary Avatar Cache:</strong> If you sign in with Google, your profile picture is cached locally in the app's private cache directory (<code>google_profile_avatar.png</code>) for up to <strong>24 hours</strong> so it loads instantly. It is deleted automatically when you sign out.</li>
+          <li><strong>Home Screen Widget:</strong> Reads only your local database totals (daily, weekly, and monthly) on-device to display them on your Android home screen.</li>
+          <li><strong>CSV Import / Export:</strong> Exports are generated locally and shared only through Android's native share sheet when you tap export. Imports are read directly from the file you select via Android's document picker.</li>
         </ul>
         <div class="callout">
           <strong>Offline-First:</strong> You can use Expense Tracker completely without signing in.
@@ -456,9 +458,11 @@
       <section id="security">
         <h2>8. Security</h2>
         <p>
-          Local app data is protected inside Android's application sandbox. Optional backups use HTTPS
-          directly between your device and Google's Drive API using OAuth 2.0 tokens managed by Android's
-          Credential Manager.
+          Local app data is protected inside Android's application sandbox. Optional App Lock uses Android's
+          <code>BiometricPrompt</code> (handled strictly by the OS—Expense Tracker never sees or stores biometric data)
+          and/or a locally SHA-256 hashed PIN with progressive rate limiting after repeated failed attempts.
+          Optional backups use HTTPS directly between your device and Google's Drive API using OAuth 2.0 tokens
+          managed by Android's Credential Manager and Play Services Authorization.
         </p>
       </section>
 
